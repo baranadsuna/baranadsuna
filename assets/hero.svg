@@ -24,7 +24,7 @@
     .route{stroke-dasharray:900;stroke-dashoffset:900;animation:route 9.0s ease-in-out infinite}
     @keyframes route{0%,30%{stroke-dashoffset:900}62%,85%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
     .role{opacity:0;animation:role 12s infinite}
-    @keyframes role{0%{opacity:0;transform:translateY(8px)}3%,30%{opacity:1;transform:translateY(0)}33%,100%{opacity:0;transform:translateY(-8px)}}
+    @keyframes role{0%{opacity:0;transform:translateY(8px)}2%,23%{opacity:1;transform:translateY(0)}25%,100%{opacity:0;transform:translateY(-8px)}}
     .caret{animation:blink 1s steps(1) infinite} @keyframes blink{50%{opacity:0}}
     .scan{animation:scan 6s linear infinite} @keyframes scan{0%{transform:translateY(0)}100%{transform:translateY(356px)}}
     .pulse{animation:pulse 2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
