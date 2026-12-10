@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 210" width="600" height="210" role="img" aria-label="Street View Navigator">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#08101a"/><stop offset="1" stop-color="#050a10"/></linearGradient>
+  <radialGradient id="halo" cx="0.85" cy="0.5" r="0.6"><stop offset="0" stop-color="#38bdf8" stop-opacity=".16"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+  <clipPath id="clip"><rect width="600" height="210" rx="16"/></clipPath>
+  <style>
+    .sans{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif} .mono{font-family:'Cascadia Code', 'JetBrains Mono', Consolas, 'Courier New', monospace}
+    @keyframes mr{0%{transform:scale(.1);opacity:.9}100%{transform:scale(1);opacity:0}}
+    @keyframes blinkd{0%,100%{opacity:.35}50%{opacity:1}}
+    @keyframes sweep{from{transform:rotate(-35deg)}to{transform:rotate(35deg)}}
+    @keyframes rise{from{transform:scaleY(.85)}to{transform:scaleY(1.05)}}
+    @keyframes float{from{transform:translateY(0)}to{transform:translateY(-6px)}}
+  </style>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="600" height="210" fill="url(#bg)"/>
+<rect width="600" height="210" fill="url(#halo)"/>
+<line x1="0" y1="0" x2="0" y2="210" stroke="#38bdf8" stroke-opacity=".035"/>
+<line x1="30" y1="0" x2="30" y2="210" stroke="#38bdf8" stroke-opacity=".035"/>
+<line x1="60" y1="0" x2="60" y2="210" stroke="#38bdf8" stroke-opacity=".035"/>
+<line x1="90" y1="0" x2="90" y2="210" stroke="#38bdf8" stroke-opacity=".035"/>
+<line x1="120" y1="0" x2="120" y2="210" stroke="#38bdf8" stroke-opacity=".035"/>
+<line x1="150" y1="0" x2="150" y2="210" stroke="#38bdf8" stroke-opacity=".035"/>
+<line x1="180" y1="0" x2="180" y2="210" stroke="#38bdf8" stroke-opacity=".035"/>
+<line x1="210" y1="0" x2="210" y2="210" stroke="#38bdf8" stroke-opacity=".035"/>
+<line x1="240" y1="0" x2="240" y2="210" stroke="#38bdf8" stroke-opacity=".035"/>
+<line x1="270" y1="0" x2="270" y2="210" stroke="#38bdf8" stroke-opacity=".035"/>
+<line x1="300" y1="0" x2="300" y2="210" stroke="#38bdf8" stroke-opacity=".035"/>
+<line x1="330" y1="0" x2="330" y2="210" stroke="#38bdf8" stroke-opacity=".035"/>
+<line x1="360" y1="0" x2="360" y2="210" stroke="#38bdf8" stroke-opacity=".035"/>
+<line x1="390" y1="0" x2="390" y2="210" stroke="#38bdf8" stroke-opacity=".035"/>
+<line x1="420" y1="0" x2="420" y2="210" stroke="#38bdf8" stroke-opacity=".035"/>
+<line x1="450" y1="0" x2="450" y2="210" stroke="#38bdf8" stroke-opacity=".035"/>
+<line x1="480" y1="0" x2="480" y2="210" stroke="#38bdf8" stroke-opacity=".035"/>
+<line x1="510" y1="0" x2="510" y2="210" stroke="#38bdf8" stroke-opacity=".035"/>
+<line x1="540" y1="0" x2="540" y2="210" stroke="#38bdf8" stroke-opacity=".035"/>
+<line x1="570" y1="0" x2="570" y2="210" stroke="#38bdf8" stroke-opacity=".035"/>
+<rect x="0" y="0" width="5" height="210" fill="#38bdf8"/>
+<g style="transform-origin:490.0px 135.0px;animation:sweep 4s ease-in-out infinite alternate"><path d="M490.0,135.0 L450.0,60.0 A86,86 0 0 1 530.0,60.0 Z" fill="#38bdf8" fill-opacity=".18" stroke="#38bdf8" stroke-opacity=".6"/></g>
+<line x1="400" y1="135.0" x2="580" y2="135.0" stroke="#38bdf8" stroke-opacity=".45" stroke-width="3"/>
+<circle cx="490.0" cy="135.0" r="7" fill="#fbbf24" stroke="#04080f" stroke-width="2"/>
+<text class="mono" x="34" y="42" font-size="12" letter-spacing="1.5" fill="#38bdf8">QGIS PLUGIN</text>
+<rect x="146" y="28" width="64" height="20" rx="10" fill="#38bdf8" fill-opacity=".14"/>
+<text class="mono" x="178" y="42" font-size="11.5" text-anchor="middle" fill="#38bdf8">v1.4.2</text>
+<text class="sans" x="32" y="84" font-size="27" font-weight="700" fill="#e6edf3">Street View Navigator</text>
+<text class="sans" x="34" y="116" font-size="15" fill="#8b98a9">Drag-and-drop Pegman with a resizable Picture-in-Picture</text>
+<text class="sans" x="34" y="138" font-size="15" fill="#8b98a9">Street View, live FOV cone and field observation log.</text>
+<rect x="34" y="166" width="77" height="24" rx="6" fill="#111c27" stroke="#3b4757"/>
+<text class="mono" x="73" y="182" font-size="11.5" text-anchor="middle" fill="#e6edf3" fill-opacity=".8">WebView2</text>
+<rect x="119" y="166" width="40" height="24" rx="6" fill="#111c27" stroke="#3b4757"/>
+<text class="mono" x="139" y="182" font-size="11.5" text-anchor="middle" fill="#e6edf3" fill-opacity=".8">Qt6</text>
+<rect x="167" y="166" width="40" height="24" rx="6" fill="#111c27" stroke="#3b4757"/>
+<text class="mono" x="188" y="182" font-size="11.5" text-anchor="middle" fill="#e6edf3" fill-opacity=".8">PiP</text>
+<text class="mono" x="576" y="194" font-size="11" text-anchor="end" fill="#8b98a9" fill-opacity=".7">street_view_pip ↗</text>
+</g>
+<rect x=".75" y=".75" width="598.5" height="208.5" rx="16" fill="none" stroke="#38bdf8" stroke-opacity=".28" stroke-width="1.5"/>
+</svg>

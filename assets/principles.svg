@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="Five working principles">
+<style>.sans{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif} .mono{font-family:'Cascadia Code', 'JetBrains Mono', Consolas, 'Courier New', monospace} .t{animation:glow 5s ease-in-out infinite} @keyframes glow{0%,100%{stroke-opacity:.25}10%{stroke-opacity:.9}20%{stroke-opacity:.25}}</style>
+<rect class="t" style="animation-delay:0s" x="1.0" y="1" width="226.8" height="148" rx="14" fill="#07101a" stroke="#22c55e" stroke-width="1.5"/>
+<text class="mono" x="20.0" y="36" font-size="13" fill="#22c55e">01</text>
+<line x1="46.0" y1="31" x2="208.8" y2="31" stroke="#22c55e" stroke-opacity=".25"/>
+<text class="sans" x="20.0" y="70" font-size="19" font-weight="700" fill="#e6edf3">Zero hallucination</text>
+<text class="sans" x="20.0" y="98" font-size="14" fill="#8b98a9">Every metric comes from</text>
+<text class="sans" x="20.0" y="118" font-size="14" fill="#8b98a9">real geometries.</text>
+<rect class="t" style="animation-delay:1s" x="243.8" y="1" width="226.8" height="148" rx="14" fill="#07101a" stroke="#38bdf8" stroke-width="1.5"/>
+<text class="mono" x="262.8" y="36" font-size="13" fill="#38bdf8">02</text>
+<line x1="288.8" y1="31" x2="451.6" y2="31" stroke="#38bdf8" stroke-opacity=".25"/>
+<text class="sans" x="262.8" y="70" font-size="19" font-weight="700" fill="#e6edf3">Real DOIs</text>
+<text class="sans" x="262.8" y="98" font-size="14" fill="#8b98a9">Every citation checked</text>
+<text class="sans" x="262.8" y="118" font-size="14" fill="#8b98a9">against Crossref.</text>
+<rect class="t" style="animation-delay:2s" x="486.6" y="1" width="226.8" height="148" rx="14" fill="#07101a" stroke="#a78bfa" stroke-width="1.5"/>
+<text class="mono" x="505.6" y="36" font-size="13" fill="#a78bfa">03</text>
+<line x1="531.6" y1="31" x2="694.4" y2="31" stroke="#a78bfa" stroke-opacity=".25"/>
+<text class="sans" x="505.6" y="70" font-size="19" font-weight="700" fill="#e6edf3">No orphan analysis</text>
+<text class="sans" x="505.6" y="98" font-size="14" fill="#8b98a9">Each result feeds a</text>
+<text class="sans" x="505.6" y="118" font-size="14" fill="#8b98a9">planning synthesis.</text>
+<rect class="t" style="animation-delay:3s" x="729.4" y="1" width="226.8" height="148" rx="14" fill="#07101a" stroke="#f59e0b" stroke-width="1.5"/>
+<text class="mono" x="748.4" y="36" font-size="13" fill="#f59e0b">04</text>
+<line x1="774.4" y1="31" x2="937.2" y2="31" stroke="#f59e0b" stroke-opacity=".25"/>
+<text class="sans" x="748.4" y="70" font-size="19" font-weight="700" fill="#e6edf3">EPSG:5253</text>
+<text class="sans" x="748.4" y="98" font-size="14" fill="#8b98a9">Distances and areas</text>
+<text class="sans" x="748.4" y="118" font-size="14" fill="#8b98a9">in TUREF / TM30.</text>
+<rect class="t" style="animation-delay:4s" x="972.2" y="1" width="226.8" height="148" rx="14" fill="#07101a" stroke="#f472b6" stroke-width="1.5"/>
+<text class="mono" x="991.2" y="36" font-size="13" fill="#f472b6">05</text>
+<line x1="1017.2" y1="31" x2="1180.0" y2="31" stroke="#f472b6" stroke-opacity=".25"/>
+<text class="sans" x="991.2" y="70" font-size="19" font-weight="700" fill="#e6edf3">Human judgment</text>
+<text class="sans" x="991.2" y="98" font-size="14" fill="#8b98a9">Weights and thresholds</text>
+<text class="sans" x="991.2" y="118" font-size="14" fill="#8b98a9">stay the planner's call.</text>
+</svg>
